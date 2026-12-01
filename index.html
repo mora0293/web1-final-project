@@ -14,15 +14,17 @@
             <nav>
                 <img src="images/logo.png" alt="Yellow logo displaying three stars">
                 <ul>
-                    <li>Home</li>
-                    <li>About Us</li>
-                    <li>Services</li>
-                    <li>Team</li>
-                    <li>Contact</li>
+                    <li class="navigation"><a href="#">Home</a></li>
+                    <!-- I believe I can use the nth child to change the home background colour -->
+                    <li class="navigation"><a href="#">About Us</a></li>
+                    <li class="navigation"><a href="#">Services</a></li>
+                    <li class="navigation"><a href="#">Team</a></li>
+                    <li class="navigation"><a href="#">Contact</a></li>
                 </ul>
                 <search>
                     <input type="search" id="search_bar" placeholder="search">
                     <button class="search"></button>
+                    <!-- there is a button, I just hasn't figured how to add the icon, it seems like an svg thing(?), I'll figure it out while working on my CSS -->
                 </search>
             </nav>
         </div>
@@ -68,7 +70,7 @@
                     repudiandae fugit tempore quis assumenda ex quae quia
                     ea. Aliquid, nulla.
                 </p>
-                <button class="dt" type="button">Digital Plans</button>
+                <button class="services" type="button">Digital Plans</button>
             </div>
             <div>
                 <img src="images/marketing.jpg" alt="An open laptop">
@@ -80,7 +82,7 @@
                     repudiandae fugit tempore quis assumenda ex quae quia
                     ea. Aliquid, nulla.
                 </p>
-                <button class="m" type="button">Marketing Plans</button>
+                <button class="services" type="button">Marketing Plans</button>
             </div>
             <div>
                 <img src="images/video.jpg" alt="A phone with the YouTube logo">
@@ -92,7 +94,7 @@
                     repudiandae fugit tempore quis assumenda ex quae quia
                     ea. Aliquid, nulla.
                 </p>
-                <button class="vp" type="button">Video Plans</button>
+                <button class="services" type="button">Video Plans</button>
             </div>
             <div>
                 <img src="images/web.jpg" alt="A phone and a pen on top of a notebook">
@@ -104,7 +106,7 @@
                     repudiandae fugit tempore quis assumenda ex quae quia
                     ea. Aliquid, nulla.
                 </p>
-                <button class="wd" type="button">Web Plans</button>
+                <button class="services" type="button">Web Plans</button>
             </div>
             <div>
                 <img src="images/print.jpg" alt="Colourful newspaper boxes">
@@ -116,7 +118,8 @@
                     repudiandae fugit tempore quis assumenda ex quae quia
                     ea. Aliquid, nulla.
                 </p>
-                <button class="p" type="button">Print Plans</button>
+                <button class="services" type="button">Print Plans</button>
+                <!-- class=services to apply the same style to all 5 buttons -->
             </div>
         </section>
         <section>
@@ -134,7 +137,7 @@
         <section>
             <h2>Our Team</h2>
             <img src="images/john.jpg" alt="John in front of a colourful background">
-            <div>
+            <div class="person">
                 <h3>Jonh Doe</h3>
                 <h4>CEO and Co-owner</h4>
                 <p>
@@ -146,7 +149,7 @@
                 </p>
             </div>
             <img src="images/bob.jpg" alt="Bob in front of a tile wall with a plant next to him">
-            <div>
+            <div class="person">
                 <h3>Bob Rite</h3>
                 <h4>CFO and Co-owner</h4>
                 <p>
@@ -156,6 +159,7 @@
                     voluptas expedita blanditiis vero quidem accusantium
                     possimus.
                 </p>
+                <!-- not sure if I should have added the classes to a smaller category, but I guess I can still use this one, if it doesn't work as expected I'll do more defined targets -->
             </div>
         </section>
         <section>
@@ -205,8 +209,8 @@
             </div>
         </section>
         <footer>
-            © Copyright Three Stars Media, 2020 <br>
-            All images were taken by Unsplash
+            <p> © Copyright Three Stars Media, 2020</p>
+            <p>All images were taken by <a href="https://unsplash.com/">Unsplash</a></p>
         </footer>
     </div>
 </body>
