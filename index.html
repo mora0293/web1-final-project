@@ -8,212 +8,219 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
         rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
     <!-- will only link to css later -->
     <title>Final Assignemnt</title>
 </head>
 
 <body>
     <div class="wrapper">
-        <div>
-            <nav>
-                <img src="images/logo.png" alt="Yellow logo displaying three stars">
-                <ul>
-                    <li class="navigation"><a href="#">Home</a></li>
-                    <!-- I believe I can use the nth child to change the home background colour -->
-                    <li class="navigation"><a href="#">About Us</a></li>
-                    <li class="navigation"><a href="#">Services</a></li>
-                    <li class="navigation"><a href="#">Team</a></li>
-                    <li class="navigation"><a href="#">Contact</a></li>
-                </ul>
-                <search>
-                    <input type="search" id="search_bar" placeholder="search">
-                    <button class="search"></button>
-                    <!-- there is a button, I just hasn't figured how to add the icon, it seems like an svg thing(?), I'll figure it out while working on my CSS -->
-                </search>
-            </nav>
-        </div>
-        <section>
-            <header>
-                <img src="images/main-banner.jpg" alt="Background image of an office">
-                <h1>Welcome to Three Star Media</h1>
-                <p>
-                    Lorem ipsum dolor, sit amet consectetur adipisicing
-                    elit. Eveniet accusamus suscipit reiciendis consequatur
-                    ipsam, sapiente recusandae quam at exercitationem quod
-                    esse ducimus harum iusto! Esse atque minima veniam sequi
-                    deserunt!
-                </p>
-                <button class="cwu" type="button">Connect With Us</button>
-            </header>
-        </section>
-        <section>
-            <img src="images/about-us.jpg" alt="Ping-pong table inside of an office">
-            <h2>About Us</h2>
-            <p>
-                Lorem ipsum dolor, sit amet consectetur adipisicing elit.
-                Facere, excepturi quam? Quae ut rem sint, facere odio
-                pariatur porro earum impedit atque provident culpa mollitia
-                repudiandae eligendi, temporibus tenetur sequi.
-            </p>
-            <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                Possimus sed harum voluptatum praesentium rem perspiciatis
-                modi alias. Maiores, qui eius eum autem voluptas neque sint
-                expedita ullam eaque, molestias praesentium?
-            </p>
-        </section>
-        <section>
-            <h2>Our Services</h2>
-            <div class="box">
-                <img src="images/digital.jpg" alt="A person working on a laptop and a phone">
-                <h3>Digital Transformation</h3>
-                <p>
-                    Lorem ipsum dolor sit amet, consectetur adipisicing
-                    elit. Earum voluptate delectus, necessitatibus maxime
-                    molestias, aliquid, et perspiciatis vitae ratione
-                    repudiandae fugit tempore quis assumenda ex quae quia
-                    ea. Aliquid, nulla.
-                </p>
-                <button class="services" type="button">Digital Plans</button>
-            </div>
-            <div class="box">
-                <img src="images/marketing.jpg" alt="An open laptop">
-                <h3>Marketing</h3>
-                <p>
-                    Lorem ipsum dolor sit amet, consectetur adipisicing
-                    elit. Earum voluptate delectus, necessitatibus maxime
-                    molestias, aliquid, et perspiciatis vitae ratione
-                    repudiandae fugit tempore quis assumenda ex quae quia
-                    ea. Aliquid, nulla.
-                </p>
-                <button class="services" type="button">Marketing Plans</button>
-            </div>
-            <div class="box">
-                <img src="images/video.jpg" alt="A phone with the YouTube logo">
-                <h3>Video Production</h3>
-                <p>
-                    Lorem ipsum dolor sit amet, consectetur adipisicing
-                    elit. Earum voluptate delectus, necessitatibus maxime
-                    molestias, aliquid, et perspiciatis vitae ratione
-                    repudiandae fugit tempore quis assumenda ex quae quia
-                    ea. Aliquid, nulla.
-                </p>
-                <button class="services" type="button">Video Plans</button>
-            </div>
-            <div class="box">
-                <img src="images/web.jpg" alt="A phone and a pen on top of a notebook">
-                <h3>Web Development</h3>
-                <p>
-                    Lorem ipsum dolor sit amet, consectetur adipisicing
-                    elit. Earum voluptate delectus, necessitatibus maxime
-                    molestias, aliquid, et perspiciatis vitae ratione
-                    repudiandae fugit tempore quis assumenda ex quae quia
-                    ea. Aliquid, nulla.
-                </p>
-                <button class="services" type="button">Web Plans</button>
-            </div>
+        <main>
             <div>
-                <img src="images/print.jpg" alt="Colourful newspaper boxes">
-                <h3>Print</h3>
-                <p>
-                    Lorem ipsum dolor sit amet, consectetur adipisicing
-                    elit. Earum voluptate delectus, necessitatibus maxime
-                    molestias, aliquid, et perspiciatis vitae ratione
-                    repudiandae fugit tempore quis assumenda ex quae quia
-                    ea. Aliquid, nulla.
-                </p>
-                <button class="services" type="button">Print Plans</button>
-                <!-- class=services to apply the same style to all 5 buttons -->
+                <nav>
+                    <img src="images/logo.png" alt="Yellow logo displaying three stars">
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <!-- I believe I can use the nth child to change the home background colour -->
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Services</a></li>
+                        <li><a href="#">Team</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                    <search>
+                        <input type="search" id="search_bar" placeholder="Search">
+                        <button class="search"></button>
+                        <!-- there is a button, I just hasn't figured how to add the icon, it seems like an svg thing(?), I'll figure it out while working on my CSS -->
+                    </search>
+                </nav>
             </div>
-        </section>
-        <section>
-            <img src="images/vision.jpg" alt="Origami boats on a flat surfice">
-            <h2>Our Vision</h2>
-            <!-- maybe h3 -->
-            <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui
-                obcaecati eius numquam consequuntur inventore, aut harum
-                tempore quo, exercitationem unde sapiente corporis officiis
-                ad impedit fuga eligendi ipsum! Dolor, architecto.
-            </p>
-            <button class="lm" type="button">Learn More</button>
-        </section>
-        <section>
-            <h2>Our Team</h2>
-            <img src="images/john.jpg" alt="John in front of a colourful background">
-            <div class="person">
-                <h3>Jonh Doe</h3>
-                <h4>CEO and Co-owner</h4>
+
+            <header>
+                <section>
+                    <img src="images/main-banner.jpg" alt="Background image of an office">
+                    <h1>Welcome to Three Star Media</h1>
+                    <p>
+                        Lorem ipsum dolor, sit amet consectetur adipisicing
+                        elit. Eveniet accusamus suscipit reiciendis consequatur
+                        ipsam, sapiente recusandae quam at exercitationem quod
+                        esse ducimus harum iusto! Esse atque minima veniam sequi
+                        deserunt!
+                    </p>
+                    <button class="cwu" type="button">Connect With Us</button>
+                </section>
+            </header>
+
+            <section class="about">
+                <img src="images/about-us.jpg" alt="Ping-pong table inside of an office">
+                <h2>About Us</h2>
+                <p>
+                    Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                    Facere, excepturi quam? Quae ut rem sint, facere odio
+                    pariatur porro earum impedit atque provident culpa mollitia
+                    repudiandae eligendi, temporibus tenetur sequi.
+                </p>
                 <p>
                     Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                    Voluptatem error distinctio magnam quis delectus nihil
-                    dolor, aperiam placeat doloribus excepturi soluta.
-                    Ducimus consequuntur nisi ipsa sit perspiciatis harum,
-                    provident soluta.
+                    Possimus sed harum voluptatum praesentium rem perspiciatis
+                    modi alias. Maiores, qui eius eum autem voluptas neque sint
+                    expedita ullam eaque, molestias praesentium?
                 </p>
-            </div>
-            <img src="images/bob.jpg" alt="Bob in front of a tile wall with a plant next to him">
-            <div class="person">
-                <h3>Bob Rite</h3>
-                <h4>CFO and Co-owner</h4>
+            </section>
+            <section class="services">
+                <h2>Our Services</h2>
+                <!-- div> article -->
+                <article class="box">
+                    <img src="images/digital.jpg" alt="A person working on a laptop and a phone">
+                    <h3>Digital Transformation</h3>
+                    <p>
+                        Lorem ipsum dolor sit amet, consectetur adipisicing
+                        elit. Earum voluptate delectus, necessitatibus maxime
+                        molestias, aliquid, et perspiciatis vitae ratione
+                        repudiandae fugit tempore quis assumenda ex quae quia
+                        ea. Aliquid, nulla.
+                    </p>
+                    <button class="services" type="button">Digital Plans</button>
+                </article>
+                <article class="box">
+                    <img src="images/marketing.jpg" alt="An open laptop">
+                    <h3>Marketing</h3>
+                    <p>
+                        Lorem ipsum dolor sit amet, consectetur adipisicing
+                        elit. Earum voluptate delectus, necessitatibus maxime
+                        molestias, aliquid, et perspiciatis vitae ratione
+                        repudiandae fugit tempore quis assumenda ex quae quia
+                        ea. Aliquid, nulla.
+                    </p>
+                    <button class="services" type="button">Marketing Plans</button>
+                </article>
+                <article class="box">
+                    <img src="images/video.jpg" alt="A phone with the YouTube logo">
+                    <h3>Video Production</h3>
+                    <p>
+                        Lorem ipsum dolor sit amet, consectetur adipisicing
+                        elit. Earum voluptate delectus, necessitatibus maxime
+                        molestias, aliquid, et perspiciatis vitae ratione
+                        repudiandae fugit tempore quis assumenda ex quae quia
+                        ea. Aliquid, nulla.
+                    </p>
+                    <button class="services" type="button">Video Plans</button>
+                </article>
+                <article class="box">
+                    <img src="images/web.jpg" alt="A phone and a pen on top of a notebook">
+                    <h3>Web Development</h3>
+                    <p>
+                        Lorem ipsum dolor sit amet, consectetur adipisicing
+                        elit. Earum voluptate delectus, necessitatibus maxime
+                        molestias, aliquid, et perspiciatis vitae ratione
+                        repudiandae fugit tempore quis assumenda ex quae quia
+                        ea. Aliquid, nulla.
+                    </p>
+                    <button class="services" type="button">Web Plans</button>
+                </article>
+                <article>
+                    <img src="images/print.jpg" alt="Colourful newspaper boxes">
+                    <h3>Print</h3>
+                    <p>
+                        Lorem ipsum dolor sit amet, consectetur adipisicing
+                        elit. Earum voluptate delectus, necessitatibus maxime
+                        molestias, aliquid, et perspiciatis vitae ratione
+                        repudiandae fugit tempore quis assumenda ex quae quia
+                        ea. Aliquid, nulla.
+                    </p>
+                    <button class="services" type="button">Print Plans</button>
+                    <!-- class=services to apply the same style to all 5 buttons -->
+                </article>
+            </section>
+            <section class="vision">
+                <img src="images/vision.jpg" alt="Origami boats on a flat surfice">
+                <h2>Our Vision</h2>
+                <!-- maybe h3 -->
                 <p>
-                    Lorem ipsum dolor sit amet consectetur, adipisicing
-                    elit. Quaerat sequi quod eius eum, ab ex molestias
-                    tempore! Cumque, ipsam, maiores in dolorum, illum
-                    voluptas expedita blanditiis vero quidem accusantium
-                    possimus.
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui
+                    obcaecati eius numquam consequuntur inventore, aut harum
+                    tempore quo, exercitationem unde sapiente corporis officiis
+                    ad impedit fuga eligendi ipsum! Dolor, architecto.
                 </p>
-                <!-- not sure if I should have added the classes to a smaller category, but I guess I can still use this one, if it doesn't work as expected I'll do more defined targets
+                <button class="lm" type="button">Learn More</button>
+            </section>
+            <section class="team">
+                <h2>Our Team</h2>
+                <img src="images/john.jpg" alt="John in front of a colourful background">
+                <div class="person">
+                    <h3>Jonh Doe</h3>
+                    <h4>CEO and Co-owner</h4>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        Voluptatem error distinctio magnam quis delectus nihil
+                        dolor, aperiam placeat doloribus excepturi soluta.
+                        Ducimus consequuntur nisi ipsa sit perspiciatis harum,
+                        provident soluta.
+                    </p>
+                </div>
+                <img src="images/bob.jpg" alt="Bob in front of a tile wall with a plant next to him">
+                <div class="person">
+                    <h3>Bob Rite</h3>
+                    <h4>CFO and Co-owner</h4>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur, adipisicing
+                        elit. Quaerat sequi quod eius eum, ab ex molestias
+                        tempore! Cumque, ipsam, maiores in dolorum, illum
+                        voluptas expedita blanditiis vero quidem accusantium
+                        possimus.
+                    </p>
+                    <!-- not sure if I should have added the classes to a smaller category, but I guess I can still use this one, if it doesn't work as expected I'll do more defined targets
                  class=person for the layout of their img, I can position them using nth child -->
 
-            </div>
-        </section>
-        <section>
-            <h2>Contact Us</h2>
-            <div>
-                <h3>Send us a message</h3>
-                <form action="-" method="get"></form>
-                <label for="name">Full Name</label>
-                <input type="text" id="name">
-                <br>
-                <label for="email">Email</label>
-                <input type="text" id="email">
-                <br>
-                <label for="message">Message</label>
-                <textarea id="message"></textarea>
-                <br>
-                <button class="send" type="button">Send</button>
-            </div>
-            <div>
-                <h3>Location</h3>
-                <iframe
-                    src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d2803.990337251314!2d-75.76052097312186!3d45.34900732107267!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1sAlgonquin%20College!5e0!3m2!1sen!2sca!4v1796056739915!5m2!1sen!2sca"
-                    width="600" height="450" style="border: 0" allowfullscreen="" loading="lazy"
-                    referrerpolicy="strict-origin-when-cross-origin"></iframe>
-            </div>
-            <div>
-                <h3>Hours of Operation</h3>
-                <table>
-                    <thead>
-                        <tr>
-                            <th scope="col">Days</th>
-                            <th scope="col">Hours</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>Monday-Friday</td>
-                            <td>9AM-6PM</td>
-                        </tr>
 
-                        <tr>
-                            <td>Saturday-Sunday</td>
-                            <td>Closed</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-        </section>
+                </div>
+            </section>
+            <section class="contact">
+                <h2>Contact Us</h2>
+                <div>
+                    <h3>Send us a message</h3>
+                    <form action="-" method="get"></form>
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name">
+                    <br>
+                    <label for="email">Email</label>
+                    <input type="text" id="email">
+                    <br>
+                    <label for="message">Message</label>
+                    <textarea id="message"></textarea>
+                    <br>
+                    <button class="send" type="button">Send</button>
+                </div>
+                <div>
+                    <h3>Hours of Operation</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Days</th>
+                                <th scope="col">Hours</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Monday-Friday</td>
+                                <td>9AM-6PM</td>
+                            </tr>
+
+                            <tr>
+                                <td>Saturday-Sunday</td>
+                                <td>Closed</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div>
+                    <h3>Location</h3>
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d2803.990337251314!2d-75.76052097312186!3d45.34900732107267!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1sAlgonquin%20College!5e0!3m2!1sen!2sca!4v1796056739915!5m2!1sen!2sca"
+                        width="600" height="450" style="border: 0" allowfullscreen="" loading="lazy"
+                        referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                </div>
+            </section>
+        </main>
         <footer>
             <p> © Copyright Three Stars Media, 2020</p>
             <p>All images were taken by <a href="https://unsplash.com/">Unsplash</a></p>
