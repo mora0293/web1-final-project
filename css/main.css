@@ -157,9 +157,10 @@ Instructions
 
 #c78c06, #ffe6ac, #222
 ****************************************************** */
+
 body {
     font-family: "Open Sans", sans-serif;
-    font-size: 28px;
+    font-size: 18px;
 }
 header {
     width: 100%;
@@ -217,19 +218,30 @@ h4 {
     font-weight: bold;
     padding: 0.5em;
 }
+.hero-image {
+    width: 100%;
+}
 
 .about {
     background-color: #ffe6ac;
+    width: 100%;
+    padding-bottom: 1em;
 }
+.about img {
+    width: 100%;
+    height: auto;
+}
+
 article {
     background-color: #ffe6ac;
+    width: 100%;
 }
 p {
     margin: 0.5em;
 }
 
 .bx {
-    width: 845px;
+    width: 100%;
     height: auto;
 }
 .services {
@@ -242,10 +254,56 @@ p {
 
 footer {
     background-color: #222;
+    width: 96%;
     color: #c78c06;
+    padding: 0.5em;
 }
 footer a {
     color: #c78c06;
 }
+
 /* I am baack! So, I kept trying things out, but now I fell I am starting to warm up, or maybe I just decided to do the easiest part so I don't get depressed hahah
 for the font sizes I used those relative sizes as guesses, I'll change in future if stops making sense... and I create a class for the images inside services so I could change the size, for now is 845px, when I find out how to fix the 1200px I will fix that too */
+.wrapper {
+    max-width: 1200px;
+}
+.map {
+    margin: 0.5em;
+    width: 96%;
+    height: auto;
+}
+table {
+    /* margin: 0.5em; */
+}
+
+/* .contact {
+    margin: 0.5em;
+} */
+
+.ctc {
+    display: flex;
+    /* width: 100%; */
+    flex-direction: column;
+    flex-grow: 1;
+}
+/* 2 min after writting the bellow comment I figured it out, using my boxes from codepen */
+
+/* I just like to mention that is a lot easier to use flexbox with visual boxes hahah
+I feel in math class when people would say "I know how to do with numbers, not with letters... it makes way more sense now */
+
+.vision img {
+    width: 100%;
+}
+
+.team img {
+    width: 100%;
+}
+
+/* I wanna cry... 
+-a lot later-
+well I don't quite know how long I was trying to figure it out on my own, I decided to go for extra help... I was a bit confused, I only managed to make it look minimally decent adding a width of 1200 but then I realized that 1200px is far from mobile first, I tried a bunch of different things and failled, I got a bit desperated... 
+in a conversation that I stated that I don't want answers I posted my code and begged for help hahhaha 
+I got a list of what I had right, wrong and what could be problematic, turns out that my sizing was pretty wrong, as I knew, so we went down to me understant what was the problem and turns out that limiting a size dont make things the size I want...  so I just add 100% instead */
+
+/* 96% is what is working for now without overflowing
+and I know I need to clean a lot around */
