@@ -197,3 +197,55 @@ it's been a while since I touched any css so its being harder than I expected.
 I've been experimenting with my wrapper, as u told me, my previous format didn't work hahah, I'll get back to it after I eat something
 I might have more divisions than needed but as I metioned I was trying till I get something and so far that was what worked
 I was really tryng to make justify or align work for centralizing my nav, what didn't work... I asked chat gpt and it remind me of the existence of text align.*/
+
+h1 {
+    font-size: 3em;
+}
+
+h2 {
+    font-size: 2em;
+    font-weight: bold;
+    padding: 0.5em;
+}
+h3 {
+    font-size: 1.5em;
+    font-weight: bold;
+    padding: 0.5em;
+}
+h4 {
+    font-size: 1.2em;
+    font-weight: bold;
+    padding: 0.5em;
+}
+
+.about {
+    background-color: #ffe6ac;
+}
+article {
+    background-color: #ffe6ac;
+}
+p {
+    margin: 0.5em;
+}
+
+.bx {
+    width: 845px;
+    height: auto;
+}
+.services {
+    margin: 0.5em;
+    font-size: 1em;
+    padding: 0.5em;
+    background-color: #222;
+    color: aliceblue;
+}
+
+footer {
+    background-color: #222;
+    color: #c78c06;
+}
+footer a {
+    color: #c78c06;
+}
+/* I am baack! So, I kept trying things out, but now I fell I am starting to warm up, or maybe I just decided to do the easiest part so I don't get depressed hahah
+for the font sizes I used those relative sizes as guesses, I'll change in future if stops making sense... and I create a class for the images inside services so I could change the size, for now is 845px, when I find out how to fix the 1200px I will fix that too */
