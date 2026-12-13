@@ -157,3 +157,43 @@ Instructions
 
 #c78c06, #ffe6ac, #222
 ****************************************************** */
+body {
+    font-family: "Open Sans", sans-serif;
+    font-size: 28px;
+}
+header {
+    width: 100%;
+}
+nav {
+    background-color: #222;
+}
+ul {
+    text-align: center;
+}
+.home {
+    background-color: #c78c06;
+}
+.home a {
+    color: #222;
+}
+
+li a {
+    text-decoration: none;
+    color: #c78c06;
+}
+li {
+    padding: 1em;
+}
+/* .search {
+    display: flex;
+    direction: column;
+    width: auto;
+    flex-grow: 1;
+    ampliar 
+} */
+
+/* Here I am, 2 hours after starting over, wish I could clearly justify all my choices so far... but most was just trying till get something right
+it's been a while since I touched any css so its being harder than I expected.
+I've been experimenting with my wrapper, as u told me, my previous format didn't work hahah, I'll get back to it after I eat something
+I might have more divisions than needed but as I metioned I was trying till I get something and so far that was what worked
+I was really tryng to make justify or align work for centralizing my nav, what didn't work... I asked chat gpt and it remind me of the existence of text align.*/
