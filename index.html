@@ -16,26 +16,26 @@
 <body>
     <div class="wrapper">
         <main>
-            <div>
-                <nav>
-                    <img src="images/logo.png" alt="Yellow logo displaying three stars">
-                    <ul>
-                        <li><a href="#">Home</a></li>
-                        <!-- I believe I can use the nth child to change the home background colour -->
-                        <li><a href="#">About Us</a></li>
-                        <li><a href="#">Services</a></li>
-                        <li><a href="#">Team</a></li>
-                        <li><a href="#">Contact</a></li>
-                    </ul>
-                    <search>
-                        <input type="search" id="search_bar" placeholder="Search">
-                        <button class="search"></button>
-                        <!-- there is a button, I just hasn't figured how to add the icon, it seems like an svg thing(?), I'll figure it out while working on my CSS -->
-                    </search>
-                </nav>
-            </div>
-
             <header>
+                <div>
+                    <nav>
+                        <img src="images/logo.png" alt="Yellow logo displaying three stars">
+                        <ul>
+                            <li><a class="home" href="#">Home</a></li>
+                            <!-- I believe I can use the nth child to change the home background colour -->
+                            <li><a href="#">About Us</a></li>
+                            <li><a href="#">Services</a></li>
+                            <li><a href="#">Team</a></li>
+                            <li><a href="#">Contact</a></li>
+                        </ul>
+                        <search>
+                            <input type="search" id="search_bar" placeholder="Search">
+                            <button class="search"></button>
+                            <!-- there is a button, I just hasn't figured how to add the icon, it seems like an svg thing(?), I'll figure it out while working on my CSS -->
+                        </search>
+                    </nav>
+                </div>
+
                 <section>
                     <img class="hero-image" src="images/main-banner.jpg" alt="Background image of an office">
                     <h1 class="hero-text">Welcome to Three Star Media</h1>
@@ -117,7 +117,7 @@
                     </p>
                     <button class="services" type="button">Web Plans</button>
                 </article>
-                <article>
+                <article class="box">
                     <img src="images/print.jpg" alt="Colourful newspaper boxes">
                     <h3>Print</h3>
                     <p>
