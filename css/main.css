@@ -217,6 +217,7 @@ h3 {
     font-size: 1.5em;
     font-weight: bold;
     padding: 0.5em;
+    margin-bottom: 0.5rem;
 }
 h4 {
     font-size: 1.2em;
@@ -233,7 +234,7 @@ h4 {
     padding-bottom: 1em;
 }
 .about img {
-    width: 95%;
+    width: 97%;
     height: auto;
     padding: 0.5rem;
 }
@@ -271,12 +272,6 @@ for the font sizes I used those relative sizes as guesses, I'll change in future
     max-width: 1200px;
 }
 
-.ctc {
-    display: flex;
-    /* width: 100%; */
-    flex-direction: column;
-    flex-grow: 1;
-}
 /* 2 min after writting the bellow comment I figured it out, using my boxes from codepen */
 
 /* I just like to mention that is a lot easier to use flexbox with visual boxes hahah
@@ -367,6 +362,23 @@ after trying ALL background proprieties I realized my problem was on the align*/
 .map {
     width: 97%;
 }
+form {
+    border: #222;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    textarea {
+        height: 8em;
+        margin-bottom: 0.5rem;
+    }
+    input {
+        height: 2em;
+    }
+    label {
+        padding: 0.5rem;
+        padding-left: 0%;
+    }
+}
 
 .contact,
 .hours,
@@ -375,7 +387,6 @@ after trying ALL background proprieties I realized my problem was on the align*/
 .oservices {
     background-color: white;
     margin: 0.5rem;
-    padding: auto;
 }
 
 table {
@@ -391,3 +402,64 @@ td {
     border: #222 solid 1px;
     padding: 1em;
 }
+
+/* I am gonna spend a long time trying to clean this code hahhaha
+at least this last part isn't that bad */
+
+.services {
+    background-color: #222;
+    color: white;
+    padding: 1.5em;
+    margin: 0.5em;
+    font-size: 18px;
+    border: #222;
+}
+.box {
+    margin-bottom: 0.5rem;
+}
+.lm {
+    background-color: #132336;
+    color: white;
+    padding: 1.5em;
+    margin: 0.5em;
+    font-size: 18px;
+    border: #c78c06 solid 1px;
+}
+
+.cwu {
+    background-color: #c78c06;
+    color: #222;
+    padding: 1.5em;
+    margin: 0.5em;
+    font-size: 18px;
+    border: #c78c06 solid 1px;
+}
+
+#search_bar {
+    width: 95%;
+    height: 2.5em;
+    border: 5% #676666 solid 1px;
+    margin-bottom: 0.5rem;
+    margin-left: 0.5rem;
+}
+/* Just wanted to share that the round margin I had no idea if was gonna work BUT IT DID!!!
+ */
+
+.search {
+    background-color: #222;
+    border: #c78c06 solid 1px;
+    /* padding: 0.3em; */
+    margin-bottom: 0.5rem;
+    margin-right: 0.5rem;
+}
+.sbar {
+    display: flex;
+}
+.send {
+    background-color: #222;
+    border: #222 solid 1px;
+    color: #c78c06;
+    padding: 0.2rem;
+    width: fit-content;
+}
+/* Tuesday 3:08pm and I think I am done the mobile, I still need to figure it out a bit of the alignemnt but at least I can see something right... */

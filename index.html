@@ -31,11 +31,25 @@
                     <li><a href="#">Team</a></li>
                     <li><a href="#">Contact</a></li>
                 </ul>
-                <search>
+                <div class="sbar">
                     <input type="search" id="search_bar" placeholder="Search">
-                    <button class="search"></button>
+                    <!-- Icon I copied and pasted from:https://icons8.com/icons/set/magnifying-glass--black
+                         on the website I changed the colour and on the code I changed the size -->
+                    <button class="search"><svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="20"
+                            height="20" viewBox="0,0,256,256">
+                            <g fill="#c78c06" fill-rule="nonzero" stroke="none" stroke-width="1" stroke-linecap="butt"
+                                stroke-linejoin="miter" stroke-miterlimit="10" stroke-dasharray="" stroke-dashoffset="0"
+                                font-family="none" font-weight="none" font-size="none" text-anchor="none"
+                                style="mix-blend-mode: normal">
+                                <g transform="scale(8.53333,8.53333)">
+                                    <path
+                                        d="M13,3c-5.511,0 -10,4.489 -10,10c0,5.511 4.489,10 10,10c2.39651,0 4.59738,-0.85101 6.32227,-2.26367l5.9707,5.9707c0.25082,0.26124 0.62327,0.36648 0.97371,0.27512c0.35044,-0.09136 0.62411,-0.36503 0.71547,-0.71547c0.09136,-0.35044 -0.01388,-0.72289 -0.27512,-0.97371l-5.9707,-5.9707c1.41266,-1.72488 2.26367,-3.92576 2.26367,-6.32227c0,-5.511 -4.489,-10 -10,-10zM13,5c4.43012,0 8,3.56988 8,8c0,4.43012 -3.56988,8 -8,8c-4.43012,0 -8,-3.56988 -8,-8c0,-4.43012 3.56988,-8 8,-8z">
+                                    </path>
+                                </g>
+                            </g>
+                        </svg></button>
                     <!-- there is a button, I just hasn't figured how to add the icon, it seems like an svg thing(?), I'll figure it out while working on my CSS -->
-                </search>
+                </div>
             </nav>
 
 
@@ -50,7 +64,7 @@
                         esse ducimus harum iusto! Esse atque minima veniam sequi
                         deserunt!
                     </p>
-                    <button class="cwu" type="button">Connect With Us</button>
+                    <button class="cwu" type="button">Connect With Us ▶</button>
                 </div>
             </section>
         </header>
@@ -84,7 +98,7 @@
                     repudiandae fugit tempore quis assumenda ex quae quia
                     ea. Aliquid, nulla.
                 </p>
-                <button class="services" type="button">Digital Plans</button>
+                <button class="services" type="button">Digital Plans ▶ </button>
             </article>
             <article class="box">
                 <img class=bx src="images/marketing.jpg" alt="An open laptop">
@@ -96,7 +110,7 @@
                     repudiandae fugit tempore quis assumenda ex quae quia
                     ea. Aliquid, nulla.
                 </p>
-                <button class="services" type="button">Marketing Plans</button>
+                <button class="services" type="button">Marketing Plans ▶ </button>
             </article>
             <article class="box">
                 <img class=bx src="images/video.jpg" alt="A phone with the YouTube logo">
@@ -108,7 +122,7 @@
                     repudiandae fugit tempore quis assumenda ex quae quia
                     ea. Aliquid, nulla.
                 </p>
-                <button class="services" type="button">Video Plans</button>
+                <button class="services" type="button">Video Plans ▶ </button>
             </article>
             <article class="box">
                 <img class=bx src="images/web.jpg" alt="A phone and a pen on top of a notebook">
@@ -120,7 +134,7 @@
                     repudiandae fugit tempore quis assumenda ex quae quia
                     ea. Aliquid, nulla.
                 </p>
-                <button class="services" type="button">Web Plans</button>
+                <button class="services" type="button">Web Plans ▶ </button>
             </article>
             <article class="box">
                 <img class=bx src="images/print.jpg" alt="Colourful newspaper boxes">
@@ -132,7 +146,7 @@
                     repudiandae fugit tempore quis assumenda ex quae quia
                     ea. Aliquid, nulla.
                 </p>
-                <button class="services" type="button">Print Plans</button>
+                <button class="services" type="button">Print Plans ▶</button>
                 <!-- class=services to apply the same style to all 5 buttons -->
             </article>
         </section>
@@ -147,7 +161,7 @@
                     tempore quo, exercitationem unde sapiente corporis officiis
                     ad impedit fuga eligendi ipsum! Dolor, architecto.
                 </p>
-                <button class="lm" type="button">Learn More</button>
+                <button class="lm" type="button">Learn More ▶</button>
             </div>
         </section>
         <div class="wrapper">
@@ -185,20 +199,20 @@
             <section class="contact">
                 <h2>Contact Us</h2>
                 <h3>Send us a message</h3>
-                <div class="ctc">
 
-                    <form action="-" method="get"></form>
+                <form action="-" method="get">
                     <label for="name">Full Name</label>
                     <input type="text" id="name">
-                    <br>
+
                     <label for="email">Email</label>
                     <input type="text" id="email">
-                    <br>
+
                     <label for="message">Message</label>
                     <textarea id="message"></textarea>
-                    <br>
+
                     <button class="send" type="button">Send</button>
-                </div>
+                </form>
+
                 <div class="hours">
                     <h3>Hours of Operation</h3>
                     <table>
