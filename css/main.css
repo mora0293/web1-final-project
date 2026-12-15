@@ -133,7 +133,10 @@ table {
     border-collapse: collapse;
     border-spacing: 0;
 }
-/* ************************************************* */
+/* *************************************************
+< Reset                              Instructions >
+****************************************************
+*/
 
 /* Create a separate folder for your CSS file
 Add CSS reset code in the start of the file or linked before your stylesheet in the <head>
@@ -160,7 +163,7 @@ Instructions
 
 body {
     font-family: "Open Sans", sans-serif;
-    font-size: 18px;
+    font-size: 14px;
 }
 header {
     width: 100%;
@@ -201,6 +204,8 @@ I was really tryng to make justify or align work for centralizing my nav, what d
 
 h1 {
     font-size: 3em;
+    font-weight: bold;
+    /* color: white; */
 }
 
 h2 {
@@ -249,7 +254,7 @@ p {
     font-size: 1em;
     padding: 0.5em;
     background-color: #222;
-    color: aliceblue;
+    color: white;
 }
 
 footer {
@@ -272,13 +277,6 @@ for the font sizes I used those relative sizes as guesses, I'll change in future
     width: 96%;
     height: auto;
 }
-table {
-    /* margin: 0.5em; */
-}
-
-/* .contact {
-    margin: 0.5em;
-} */
 
 .ctc {
     display: flex;
@@ -307,3 +305,45 @@ I got a list of what I had right, wrong and what could be problematic, turns out
 
 /* 96% is what is working for now without overflowing
 and I know I need to clean a lot around */
+
+/* getting back to work now...I was just doing some research and just found out that hero section is a convention for web design, I honestly feel like I missed some part of the information when it comes to this... previously I had placed the link for the 3wschool hero image but yesterday I was working on that and it looked really bad hahha
+so I am getting back to it today,I was discussing possibilities with ChatGPT, and apparantly I can use grid for that as well, so I am going into the MDN documentation+ my grid exercises to try figure this out I remember the overlaping but want to see if I can make that work
+ */
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+.hero-image {
+    grid-column: 1/2;
+    grid-row: 1/2;
+    z-index: 1;
+}
+.hero-text {
+    padding: 0.5rem;
+    align-content: center;
+    background-color: #22222289;
+    color: white;
+    grid-column: 1/2;
+    grid-row: 1/2;
+    z-index: 2;
+}
+
+/* 1st update, not so like the grid codepen hahah...
+ .hero {
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+.hero-img {
+    grid: 1/ 2;
+}
+.hero-text {
+    grid-column: 1/ 2;
+}as you can tell, not great
+
+z-index might help
+I am really glad I saved this... I was trying some other stuff and wasn't working... so I asked gpt to take a look.. It seems "img" in css cant work if I have "image" in html. At least I can use the same thing for "our vision"
+
+still figuring out how to adjust the backgrund size, but at least I am last desperated than yesterday...*/
