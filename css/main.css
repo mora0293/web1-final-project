@@ -233,8 +233,9 @@ h4 {
     padding-bottom: 1em;
 }
 .about img {
-    width: 100%;
+    width: 95%;
     height: auto;
+    padding: 0.5rem;
 }
 
 article {
@@ -249,17 +250,14 @@ p {
     width: 100%;
     height: auto;
 }
-.services {
-    margin: 0.5em;
+.oservices {
     font-size: 1em;
-    padding: 0.5em;
-    background-color: #222;
-    color: white;
+    color: 222;
 }
 
 footer {
     background-color: #222;
-    width: 96%;
+    width: 97%;
     color: #c78c06;
     padding: 0.5em;
 }
@@ -271,11 +269,6 @@ footer a {
 for the font sizes I used those relative sizes as guesses, I'll change in future if stops making sense... and I create a class for the images inside services so I could change the size, for now is 845px, when I find out how to fix the 1200px I will fix that too */
 .wrapper {
     max-width: 1200px;
-}
-.map {
-    margin: 0.5em;
-    width: 96%;
-    height: auto;
 }
 
 .ctc {
@@ -322,7 +315,7 @@ so I am getting back to it today,I was discussing possibilities with ChatGPT, an
 }
 .hero-text {
     padding: 0.5rem;
-    align-content: center;
+    align-self: center;
     background-color: #22222289;
     color: white;
     grid-column: 1/2;
@@ -346,4 +339,55 @@ so I am getting back to it today,I was discussing possibilities with ChatGPT, an
 z-index might help
 I am really glad I saved this... I was trying some other stuff and wasn't working... so I asked gpt to take a look.. It seems "img" in css cant work if I have "image" in html. At least I can use the same thing for "our vision"
 
-still figuring out how to adjust the backgrund size, but at least I am last desperated than yesterday...*/
+still figuring out how to adjust the backgrund size, but at least I am last desperated than yesterday...
+after trying ALL background proprieties I realized my problem was on the align*/
+.vision {
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+.vision-img {
+    grid-column: 1/2;
+    grid-row: 1/2;
+    z-index: 1;
+}
+.vision-txt {
+    padding: 0.5rem;
+    align-self: center;
+
+    color: white;
+    grid-column: 1/2;
+    grid-row: 1/2;
+    z-index: 2;
+}
+.person {
+    background-color: #ffe6ac;
+    padding: 0.5rem;
+}
+.map {
+    width: 97%;
+}
+
+.contact,
+.hours,
+.map,
+.team,
+.oservices {
+    background-color: white;
+    margin: 0.5rem;
+    padding: auto;
+}
+
+table {
+    border: #222 solid 1px;
+    width: 100%;
+}
+thead {
+    background-color: #ffe6ac;
+}
+
+th,
+td {
+    border: #222 solid 1px;
+    padding: 1em;
+}
