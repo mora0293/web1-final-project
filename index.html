@@ -164,40 +164,41 @@
                 <button class="lm" type="button">Learn More ▶</button>
             </div>
         </section>
-        <div class="wrapper">
-            <section class="team">
-                <h2>Our Team</h2>
-                <img src="images/john.jpg" alt="John in front of a colourful background">
-                <div class="person">
-                    <h3>Jonh Doe</h3>
-                    <h4>CEO and Co-owner</h4>
-                    <p>
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                        Voluptatem error distinctio magnam quis delectus nihil
-                        dolor, aperiam placeat doloribus excepturi soluta.
-                        Ducimus consequuntur nisi ipsa sit perspiciatis harum,
-                        provident soluta.
-                    </p>
-                </div>
-                <img src="images/bob.jpg" alt="Bob in front of a tile wall with a plant next to him">
-                <div class="person">
-                    <h3>Bob Rite</h3>
-                    <h4>CFO and Co-owner</h4>
-                    <p>
-                        Lorem ipsum dolor sit amet consectetur, adipisicing
-                        elit. Quaerat sequi quod eius eum, ab ex molestias
-                        tempore! Cumque, ipsam, maiores in dolorum, illum
-                        voluptas expedita blanditiis vero quidem accusantium
-                        possimus.
-                    </p>
-                    <!-- not sure if I should have added the classes to a smaller category, but I guess I can still use this one, if it doesn't work as expected I'll do more defined targets
+
+        <section class="team">
+            <h2>Our Team</h2>
+            <img class="john" src="images/john.jpg" alt="John in front of a colourful background">
+            <div class="person1">
+                <h3>Jonh Doe</h3>
+                <h4>CEO and Co-owner</h4>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    Voluptatem error distinctio magnam quis delectus nihil
+                    dolor, aperiam placeat doloribus excepturi soluta.
+                    Ducimus consequuntur nisi ipsa sit perspiciatis harum,
+                    provident soluta.
+                </p>
+            </div>
+            <img class="bob" src="images/bob.jpg" alt="Bob in front of a tile wall with a plant next to him">
+            <div class="person2">
+                <h3>Bob Rite</h3>
+                <h4>CFO and Co-owner</h4>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur, adipisicing
+                    elit. Quaerat sequi quod eius eum, ab ex molestias
+                    tempore! Cumque, ipsam, maiores in dolorum, illum
+                    voluptas expedita blanditiis vero quidem accusantium
+                    possimus.
+                </p>
+                <!-- not sure if I should have added the classes to a smaller category, but I guess I can still use this one, if it doesn't work as expected I'll do more defined targets
                  class=person for the layout of their img, I can position them using nth child -->
 
 
-                </div>
-            </section>
-            <section class="contact">
-                <h2>Contact Us</h2>
+            </div>
+        </section>
+        <section class="contact">
+            <h2>Contact Us</h2>
+            <div class="formh">
                 <h3>Send us a message</h3>
 
                 <form action="-" method="get">
@@ -212,38 +213,39 @@
 
                     <button class="send" type="button">Send</button>
                 </form>
+            </div>
 
-                <div class="hours">
-                    <h3>Hours of Operation</h3>
-                    <table>
-                        <thead>
-                            <tr>
-                                <th class="one" scope="col">Days</th>
-                                <th class="two" scope="col">Hours</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td class="one">Monday-Friday</td>
-                                <td class="two">9AM-6PM</td>
-                            </tr>
+            <div class="hours">
+                <h3>Hours of Operation</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th class="one" scope="col">Days</th>
+                            <th class="two" scope="col">Hours</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="one">Monday-Friday</td>
+                            <td class="two">9AM-6PM</td>
+                        </tr>
 
-                            <tr>
-                                <td class="one">Saturday-Sunday</td>
-                                <td class="two">Closed</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-                <div>
-                    <h3>Location</h3>
-                    <iframe class="map"
-                        src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d2803.990337251314!2d-75.76052097312186!3d45.34900732107267!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1sAlgonquin%20College!5e0!3m2!1sen!2sca!4v1796056739915!5m2!1sen!2sca"
-                        width="600" height="450" style="border: 0" allowfullscreen="" loading="lazy"
-                        referrerpolicy="strict-origin-when-cross-origin"></iframe>
-                </div>
-            </section>
-        </div>
+                        <tr>
+                            <td class="one">Saturday-Sunday</td>
+                            <td class="two">Closed</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="location">
+                <h3>Location</h3>
+                <iframe class="map"
+                    src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d2803.990337251314!2d-75.76052097312186!3d45.34900732107267!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1sAlgonquin%20College!5e0!3m2!1sen!2sca!4v1796056739915!5m2!1sen!2sca"
+                    width="600" height="450" style="border: 0" allowfullscreen="" loading="lazy"
+                    referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+        </section>
+
     </main>
     <footer>
         <p> © Copyright Three Stars Media, 2020</p>

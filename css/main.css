@@ -258,7 +258,7 @@ p {
 
 footer {
     background-color: #222;
-    width: 97%;
+    width: 100%;
     color: #c78c06;
     padding: 0.5em;
 }
@@ -355,7 +355,8 @@ after trying ALL background proprieties I realized my problem was on the align*/
     grid-row: 1/2;
     z-index: 2;
 }
-.person {
+.person1,
+.person2 {
     background-color: #ffe6ac;
     padding: 0.5rem;
 }
@@ -368,11 +369,11 @@ form {
     flex-direction: column;
     flex-grow: 1;
     textarea {
-        height: 8em;
+        height: 10em;
         margin-bottom: 0.5rem;
     }
     input {
-        height: 2em;
+        height: 3em;
     }
     label {
         padding: 0.5rem;
@@ -462,4 +463,58 @@ at least this last part isn't that bad */
     padding: 0.2rem;
     width: fit-content;
 }
-/* Tuesday 3:08pm and I think I am done the mobile, I still need to figure it out a bit of the alignemnt but at least I can see something right... */
+/* Tuesday 3:08pm and I think I am done the mobile, I still need to figure it out a bit of the alignemnt but at least I can see something right
+and clean my mess... 
+a few moments later... I need to add that line on the team*/
+/* *************************************************
+
+                Media Queries 
+
+*****************************************************/
+@media screen and (min-width: 760px) {
+    .contact {
+        display: flex;
+        flex-wrap: wrap;
+    }
+    h2 {
+        flex-basis: 100%;
+    }
+    .hours {
+        flex-basis: 97%;
+        order: 3;
+    }
+    .location {
+        flex-basis: 49%;
+        order: 2;
+    }
+    .formh {
+        flex-basis: 48%;
+        order: 1;
+    }
+    /* added a new class to my form including the heading */
+}
+@media screen and (min-width: 760px) {
+    .team {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .john {
+        flex-basis: 48%;
+        order: 1;
+    }
+    .bob {
+        flex-basis: 48%;
+        order: 4;
+    }
+    .person1 {
+        flex-basis: 48%;
+        order: 2;
+    }
+    .person2 {
+        flex-basis: 48%;
+        order: 3;
+    }
+    /* 
+    to place them like that I had to change my classes, add some more */
+}
