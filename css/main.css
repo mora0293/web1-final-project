@@ -161,11 +161,17 @@ Instructions
 #c78c06, #ffe6ac, #222
 ****************************************************** */
 
-body {
-    font-family: "Open Sans", sans-serif;
-    font-size: 14px;
+.container {
     max-width: 1200px;
+    margin: 0 auto;
+    /* I asked chat gpt how to centralize the content over 1200px, I really didn't remember... but it makes sense 0 top and botton and the rest goes auto */
+    overflow: hidden;
+    font-family: "Open Sans", sans-serif;
+    font-size: 16px;
+    line-height: 1.5em;
 }
+/* maybe hid the overflow isn't the best practice, but it is pass 1 am and looks nicer now */
+
 header {
     width: 100%;
 }
@@ -187,7 +193,7 @@ li a {
     color: #c78c06;
 }
 li {
-    padding: 1em;
+    padding: 1rem;
 }
 /* .search {
     display: flex;
@@ -204,33 +210,34 @@ I might have more divisions than needed but as I metioned I was trying till I ge
 I was really tryng to make justify or align work for centralizing my nav, what didn't work... I asked chat gpt and it remind me of the existence of text align.*/
 
 h1 {
-    font-size: 3em;
+    font-size: 4rem;
     font-weight: bold;
-    /* color: white; */
+    line-height: 1.5em;
 }
 
 h2 {
-    font-size: 2em;
+    font-size: 2rem;
     font-weight: bold;
-    padding: 0.5em;
+    padding-top: 0.8em;
+    padding-bottom: 0.8em;
 }
 h3 {
-    font-size: 1.5em;
+    font-size: 1.5rem;
     font-weight: bold;
     padding: 0.5em;
     margin-bottom: 0.5rem;
 }
 h4 {
-    font-size: 1.2em;
+    font-size: 1.2rem;
     font-weight: bold;
-    padding: 0.5em;
+    padding: 0.5rem;
     border-bottom: #c78c06 solid 1px;
 }
 
 .about {
     background-color: #ffe6ac;
     width: 100%;
-    padding-bottom: 1em;
+    padding-bottom: 1rem;
 }
 .about img {
     width: 98%;
@@ -243,7 +250,8 @@ article {
     width: 100%;
 }
 p {
-    margin: 0.5em;
+    margin: 0.5rem;
+    /* line-height: 1.5em; */
 }
 
 .bx {
@@ -251,7 +259,7 @@ p {
     height: auto;
 }
 .oservices {
-    font-size: 1em;
+    font-size: 1rem;
     color: #222;
 }
 
@@ -259,7 +267,7 @@ footer {
     background-color: #222;
     width: 100%;
     color: #c78c06;
-    padding: 0.5em;
+    padding: 0.5rem;
 }
 footer a {
     color: #c78c06;
@@ -267,9 +275,6 @@ footer a {
 
 /* I am baack! So, I kept trying things out, but now I fell I am starting to warm up, or maybe I just decided to do the easiest part so I don't get depressed hahah
 for the font sizes I used those relative sizes as guesses, I'll change in future if stops making sense... and I create a class for the images inside services so I could change the size, for now is 845px, when I find out how to fix the 1200px I will fix that too */
-.wrapper {
-    max-width: 1200px;
-}
 
 /* 2 min after writting the bellow comment I figured it out, using my boxes from codepen */
 
@@ -339,7 +344,7 @@ after trying ALL background proprieties I realized my problem was on the align*/
 
 .vision-img {
     width: 100%;
-    height: 250px;
+    height: 300px;
     grid-column: 1/2;
     grid-row: 1/2;
     z-index: 1;
@@ -347,7 +352,6 @@ after trying ALL background proprieties I realized my problem was on the align*/
 .vision-txt {
     padding: 0.5rem;
     align-self: center;
-
     color: white;
     grid-column: 1/2;
     grid-row: 1/2;
@@ -367,11 +371,11 @@ form {
     flex-direction: column;
     flex-grow: 1;
     textarea {
-        height: 10em;
+        height: 10rem;
         margin-bottom: 0.5rem;
     }
     input {
-        height: 3em;
+        height: 3rem;
     }
     label {
         padding: 0.5rem;
@@ -399,7 +403,7 @@ thead {
 th,
 td {
     border: #222 solid 1px;
-    padding: 1em;
+    padding: 1rem;
 }
 
 /* I am gonna spend a long time trying to clean this code hahhaha
@@ -408,9 +412,9 @@ at least this last part isn't that bad */
 .services {
     background-color: #222;
     color: white;
-    padding: 1.5em;
-    margin: 0.5em;
-    font-size: 18px;
+    padding: 1.5rem;
+    margin: 0.5rem;
+    font-size: 16px;
     border: #222;
 }
 .box {
@@ -419,24 +423,24 @@ at least this last part isn't that bad */
 .lm {
     background-color: #132336;
     color: white;
-    padding: 1.5em;
-    margin: 0.5em;
-    font-size: 18px;
+    padding: 1.5rem;
+    margin: 0.5rem;
+    font-size: 16px;
     border: #c78c06 solid 1px;
 }
 
 .cwu {
     background-color: #c78c06;
     color: #222;
-    padding: 1.5em;
-    margin: 0.5em;
-    font-size: 18px;
+    padding: 1.5rem;
+    margin: 0.5rem;
+    font-size: 16px;
     border: #c78c06 solid 1px;
 }
 
 #search_bar {
     width: 95%;
-    height: 2.5em;
+    height: 2.5rem;
     border: #676666 solid 1px;
     /* border:5% #676666 solid 1px; */
     margin-bottom: 0.5rem;
@@ -518,13 +522,16 @@ a few moments later... I need to add that line on the team*/
     }
     /* 
     to place them like that I had to change my classes, add some more 
-    sorry, not sure about what to explain... I am using my codepen to remind me the basics of it here I used flexbox and the media one*/
+    sorry, not sure about what to explain... I am using my codepen to remind me the basics of it here I used flexbox and the media one
+    + I tried flexbox and it look terrible*/
 
     .oservices {
         display: grid;
         grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+        /* 6fr to avoid math */
         grid-template-rows: 1fr 1fr;
         gap: 1rem;
+        /* fun fact, I try to add margins for a very long time before remebering the existence of gap */
 
         :nth-child(1) {
             grid-column: 1/4;
@@ -570,8 +577,20 @@ a few moments later... I need to add that line on the team*/
         display: flex;
     }
     .hero-text {
-        padding-left: 15%;
-        padding-right: 15%;
+        margin-left: 15%;
+        margin-right: 15%;
+        /* I was using padding before but that kept the background, that's why I changed to margin */
+        padding: 2em;
+
         align-items: center;
     }
 }
+
+/* almost 1am, it is minimally similar, codes are valid... I am afraid that my long comments are not detailed enough... 18 points on comments is a lot
+well I redid all the rem/em to try to make it more uniform 
+
+So, I have grids and flexbox, my thing kinda have the 1200px, hope that part is correct, it is close enough on visuals
+if you graded my html my git pages are working, I have comments(I wish I knew how to be more detailed without saying the obvious, I'll try to add some more tomorrow), have 20+ commits so at least versioning I did great, I used the font, mobile first done, added media query... I think I covered everything
+about "%" it was just my way of making things look ok, if is the correct approach, I am not sure.
+I know I already mentioned this, but will reinforce I kept using MDN as reference, my husband keeps telling that it is the place to look hahha, I trust him... I also talk with him, he doesn't know a lot about css but his experience as a dev helps... as I documented I used Chat GPT a few times, and most of the times it was to debbug something or understand something I couldn't find (like the existence of hero section)
+I also referenced my codepen assignments, */
